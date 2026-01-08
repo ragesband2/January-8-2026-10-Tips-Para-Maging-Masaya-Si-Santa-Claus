@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Tips Para Maging Masaya Si Santa Claus</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: #fff;
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            color: #ffcc00;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .santa-image {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: block;
+            transition: filter 2s ease, transform 2s ease;
+            box-shadow: 0 0 20px rgba(255, 204, 0, 0.5);
+        }
+        
+        .santa-image:hover {
+            filter: hue-rotate(180deg) saturate(150%);
+            transform: scale(1.1);
+            box-shadow: 0 0 30px rgba(255, 204, 0, 0.8);
+        }
+        
+        .table-container {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 20px;
+            backdrop-filter: blur(5px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        th {
+            background-color: rgba(255, 204, 0, 0.3);
+            color: #fff;
+            font-weight: bold;
+        }
+        
+        tr:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+        
+        .tip-text {
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+        
+        .tip-text:hover {
+            color: #ffcc00;
+            transform: scale(1.05);
+        }
+        
+        .tip-number {
+            font-weight: bold;
+            color: #ffcc00;
+            font-size: 1.2rem;
+        }
+        
+        .year-2026 {
+            text-align: center;
+            font-size: 1.5rem;
+            margin: 20px 0;
+            color: #ffcc00;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+        }
+        
+        .image-gallery {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin: 30px 0;
+        }
+        
+        .gallery-image {
+            width: 200px;
+            height: 200px;
+            margin: 10px;
+            border-radius: 10px;
+            transition: filter 2s ease, transform 2s ease, box-shadow 2s ease;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+        }
+        
+        .gallery-image:hover {
+            filter: hue-rotate(90deg) saturate(150%);
+            transform: scale(1.05);
+            box-shadow: 0 0 25px rgba(255, 204, 0, 0.8);
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        
+        .voice-indicator {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: rgba(255, 204, 0, 0.8);
+            color: #000;
+            padding: 10px 15px;
+            border-radius: 20px;
+            display: none;
+            font-weight: bold;
+        }
+        
+        .santa-gift {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            width: 80px;
+            height: 80px;
+            cursor: pointer;
+            transition: transform 1s ease;
+        }
+        
+        .santa-gift:hover {
+            transform: rotate(15deg) scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>10 Tips Para Maging Masaya Si Santa Claus</h1>
+            <img src="https://picsum.photos/seed/santaclaus/150/150.jpg" alt="Santa Claus" class="santa-image">
+            <div class="year-2026">TAON 2026</div>
+        </header>
+        
+        <main>
+            <div class="table-container">
+                <table id="tipsTable">
+                    <thead>
+                        <tr>
+                            <th>Bilang</th>
+                            <th>Tips</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="tip-number">1</td>
+                            <td><span class="tip-text" data-voice="1">Walang Selosan</span></td>
+                        </tr>
+                        <tr>
+                            <td class="tip-number">2</td>
+                            <td><span class="tip-text" data-voice="2">Walang ex vs. bago</span></td>
+                        </tr>
+                        <tr>
+                            <td class="tip-number">3</td>
+                            <td><span class="tip-text" data-voice="3">Hindi palaaway</span></td>
+                        </tr>
+                        <tr>
+                            <td class="tip-number">4</td>
+                            <td><span class="tip-text" data-voice="4">Walang kawawang isla sa dagat</span></td>
+                        </tr>
+                        <tr>
+                            <td class="tip-number">5</td>
+                            <td><span class="tip-text" data-voice="5">Basta single safe</span></td>
+                        </tr>
+                        <tr>
+                            <td class="tip-number">6</td>
+                            <td><span class="tip-text" data-voice="6">Lahat nakakausap</span></td>
+                        </tr>
+                        <tr>
+                            <td class="tip-number">7</td>
+                            <td><span class="tip-text" data-voice="7">Pakasalan lahat ng mga asawang nanays ko</span></td>
+                        </tr>
+                        <tr>
+                            <td class="tip-number">8</td>
+                            <td><span class="tip-text" data-voice="8">Friends to Best friends to lovers focus lahat sakin the more the merrier</span></td>
+                        </tr>
+                        <tr>
+                            <td class="tip-number">9</td>
+                            <td><span class="tip-text" data-voice="9">Walang galit, break, drama, iyak walang iwanan</span></td>
+                        </tr>
+                        <tr>
+                            <td class="tip-number">10</td>
+                            <td><span class="tip-text" data-voice="10">Santa Claus hates divorce kung gusto nyo maraming regalo. Landiin lahat mahal ko sina trilyong jowas ko. Isabatas ang Polygamy law dito sa Pinas ngayon din.</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="image-gallery">
+                <img src="https://picsum.photos/seed/gift1/200/200.jpg" alt="Regalo 1" class="gallery-image">
+                <img src="https://picsum.photos/seed/gift2/200/200.jpg" alt="Regalo 2" class="gallery-image">
+                <img src="https://picsum.photos/seed/gift3/200/200.jpg" alt="Regalo 3" class="gallery-image">
+                <img src="https://picsum.photos/seed/gift4/200/200.jpg" alt="Regalo 4" class="gallery-image">
+            </div>
+        </main>
+        
+        <footer>
+            <p>© 2026 Santa Claus Tips. Lahat ng karapatan ay nakalaan.</p>
+        </footer>
+    </div>
+    
+    <div class="voice-indicator" id="voiceIndicator">Nagsasalita...</div>
+    <img src="https://picsum.photos/seed/santagift/80/80.jpg" alt="Santa Gift" class="santa-gift" id="santaGift">
+    
+    <script>
+        // Voice synthesis setup
+        const synth = window.speechSynthesis;
+        const voiceIndicator = document.getElementById('voiceIndicator');
+        
+        // Voice data for each tip
+        const voiceTexts = {
+            '1': 'Walang Selosan. Kung walang selosan, masaya si Santa Claus.',
+            '2': 'Walang ex versus bago. Lahat pantay-pantay sa mata ni Santa.',
+            '3': 'Hindi palaaway. Ang kapayapaan ay kailangan para sa masayang Pasko.',
+            '4': 'Walang kawawang isla sa dagat. Lahat ay konektado.',
+            '5': 'Basta single safe. Ang seguridad ay mahalaga kay Santa.',
+            '6': 'Lahat nakakausap. Ang komunikasyon ay susi sa relasyon.',
+            '7': 'Pakasalan lahat ng mga asawang nanays ko. Kompyansa ni Santa.',
+            '8': 'Friends to Best friends to lovers focus lahat sakin the more the merrier. Mas marami, mas masaya.',
+            '9': 'Walang galit, break, drama, iyak walang iwanan. Puro positive vibes lang.',
+            '10': 'Santa Claus hates divorce kung gusto nyo maraming regalo. Landiin lahat mahal ko sina trilyong jowas ko. Isabatas ang Polygamy law dito sa Pinas ngayon din.'
+        };
+        
+        // Add click event to all tip texts
+        document.querySelectorAll('.tip-text').forEach(element => {
+            element.addEventListener('click', function() {
+                const voiceId = this.getAttribute('data-voice');
+                speakText(voiceTexts[voiceId]);
+            });
+        });
+        
+        // Function to speak text
+        function speakText(text) {
+            // Cancel any ongoing speech
+            if (synth.speaking) {
+                synth.cancel();
+            }
+            
+            // Create new utterance
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'tl-PH'; // Tagalog language
+            
+            // Randomly select male or female voice
+            const voices = synth.getVoices();
+            const tagalogVoices = voices.filter(voice => voice.lang.includes('tl') || voice.lang.includes('fil'));
+            
+            if (tagalogVoices.length > 0) {
+                // Use Tagalog voice if available
+                utterance.voice = tagalogVoices[Math.floor(Math.random() * tagalogVoices.length)];
+            } else {
+                // Otherwise use any available voice
+                utterance.voice = voices[Math.floor(Math.random() * voices.length)];
+            }
+            
+            // Show indicator when speaking
+            utterance.onstart = function() {
+                voiceIndicator.style.display = 'block';
+            };
+            
+            // Hide indicator when done
+            utterance.onend = function() {
+                voiceIndicator.style.display = 'none';
+            };
+            
+            // Speak the text
+            synth.speak(utterance);
+        }
+        
+        // Make sure voices are loaded
+        if (speechSynthesis.onvoiceschanged !== undefined) {
+            speechSynthesis.onvoiceschanged = function() {
+                // Voices are loaded
+            };
+        }
+        
+        // Santa gift click event
+        document.getElementById('santaGift').addEventListener('click', function() {
+            const randomTip = Math.floor(Math.random() * 10) + 1;
+            speakText(voiceTexts[randomTip.toString()]);
+        });
+        
+        // Add some animation to the table rows
+        const tableRows = document.querySelectorAll('tbody tr');
+        tableRows.forEach((row, index) => {
+            row.style.opacity = '0';
+            row.style.transform = 'translateY(20px)';
+            row.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            
+            setTimeout(() => {
+                row.style.opacity = '1';
+                row.style.transform = 'translateY(0)';
+            }, 100 * index);
+        });
+    </script>
+</body>
+</html>
